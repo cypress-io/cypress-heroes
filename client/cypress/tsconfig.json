@@ -1,7 +1,12 @@
 {
-  "extends": "../tsconfig.json",
   "compilerOptions": {
-    "isolatedModules": false
+    "target": "es2017",
+    "lib": ["es2017", "dom"],
+    "types": ["cypress", "node"],
+    "moduleResolution": "node",
+    "ignoreDeprecations": "6.0",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true
   },
-  "include": ["."]
+  "include": ["**/*.ts"]
 }
